@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Queue</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+   <div class="controls">
+    <h2>Web Task Queue</h2>
+    <p>Type a task and hit add. They will process one by one.</p>
+    <input type="text" id="taskInput" placeholder="Enter task name...">
+    <button onclick="addTask()">Add Task</button>
+</div>
+
+<!-- Persistent Task List -->
+<h3>Task List:</h3>
+<ul id="task-list" style="list-style: none; padding-left: 0;"></ul>
+
+<div id="toast-container"></div>
+    
+<script src="index.js"></script>    
+</body>
+</html>
