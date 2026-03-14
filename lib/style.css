@@ -1,66 +1,68 @@
-body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            height: 100vh;
-            background-color: #f4f4.9;
-            margin: 0;
-        }
+ body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f4f4f4;
+      margin: 0;
+      padding: 2rem;
+    }
 
-        .controls {
-            background: white;
-            padding: 2rem;
-            border-radius: 12px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
-            text-align: center;
-        }
+    h2 { margin-bottom: 1rem; }
 
-        input {
-            padding: 10px;
-            border: 2px solid #ddd;
-            border-radius: 6px;
-            outline: none;
-            width: 200px;
-        }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
 
-        button {
-            padding: 10px 20px;
-            background-color: #007bff;
-            color: white;
-            border: none;
-            border-radius: 6px;
-            cursor: pointer;
-            font-weight: bold;
-            transition: background 0.3s;
-        }
+    input, button {
+      padding: 10px;
+      border: 2px solid #ddd;
+      border-radius: 6px;
+      outline: none;
+    }
 
-        button:hover {
-            background-color: #0056b3;
-        }
+    input[type="text"] { flex: 2; }
+    input[type="datetime-local"] { flex: 1.5; }
 
-        /* The Output Area (Toast Container) */
-        #toast-container {
-            position: fixed;
-            bottom: 20px;
-            right: 20px;
-            display: flex;
-            flex-direction: column;
-            gap: 10px;
-        }
+    button {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      cursor: pointer;
+      font-weight: bold;
+    }
 
-        .toast {
-            background: #333;
-            color: white;
-            padding: 12px 25px;
-            border-radius: 8px;
-            animation: slideIn 0.5s ease-out;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
-            border-left: 5px solid #28a745;
-        }
+    button:hover { background-color: #0056b3; }
 
-        @keyframes slideIn {
-            from { transform: translateX(100%); opacity: 0; }
-            to { transform: translateX(0); opacity: 1; }
-        }
+    ul { list-style: none; padding: 0; }
+
+    li {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      padding: 10px 15px;
+      margin-bottom: 10px;
+      border-radius: 8px;
+      background-color: white;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .task-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .status {
+      padding: 5px 10px;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      font-weight: bold;
+      color: white;
+    }
+
+    .Pending { background-color: #ffc107; }
+    .Completed { background-color: #28a745; }
+
+    .task-actions button { margin-left: 5px; padding: 5px 10px; font-size: 0.8rem; }
+  
